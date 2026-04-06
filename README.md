@@ -25,5 +25,5 @@ O **Notícias Cidade** é um portal de notícias funcional desenvolvido para con
 
 1. Clone este repositório:
    ```bash
-   git clone [https://github.com/SEU_USUARIO/noticias-cidade.git](https://github.com/SEU_USUARIO/noticias-cidade.git)
+   git clone https://github.com/Girlene22/Noticias-Cidade
 
